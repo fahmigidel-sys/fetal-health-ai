@@ -1,0 +1,10 @@
+streamlit
+pandas
+scikit-learn
+imbalanced-learn
+plotly
+fpdf
+requests
+streamlit-lottie
+matplotlib
+seaborn
